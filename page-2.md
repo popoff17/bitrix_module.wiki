@@ -1,1 +1,1 @@
-text [/popoff17/bitrix_module/wiki](/popoff17/bitrix_module/wiki)
+text [home](/popoff17/bitrix_module/wiki)
